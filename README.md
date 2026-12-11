@@ -79,7 +79,7 @@ The Vite development server proxies API requests to `https://localhost:7003`, so
 
 - **API connection fails:** Verify PostgreSQL is running and that the database name and credentials in `appsettings.json` are correct.
 - **React cannot reach the API:** Verify the API is running on HTTPS port `7003` or update the proxy targets in `vite.config.ts`.
-- **Database tables do not exist:** Execute `CreateDB.sql` again against the database specified by the API connection string.
-- **Seed data is empty:** Run the DML or seed-data SQL file after `CreateDB.sql`.
+- **Database tables do not exist:** Execute the [DDL script](https://github.com/blessedneelesh/AutoPlexMotors.github.io/blob/main/docs/AutoPlex_motors_DDL.sql) against the database specified by the API connection string.
+- **Seed data is empty:** Run the [DML script](https://github.com/blessedneelesh/AutoPlexMotors.github.io/blob/main/docs/AutoPlex_motors_DML.sql) after the DDL script.
 - **`npm` is not recognized:** Reopen Git Bash after installing Node.js or confirm that Node.js is added to `PATH`.
 - **CORS or certificate errors:** Confirm the frontend origin is allowed in `appsettings.Development.json` and trust the local HTTPS certificate.
