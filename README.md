@@ -31,8 +31,8 @@ cd GVSU-CIS641-FullStackDeveloper
 
 1. Open pgAdmin and connect to your PostgreSQL server.
 2. Create a database named `AutoPlex`, or use a different name and update the `AutoPlexDatabase` connection string in `src/ServicePeer/AutoPlex/AutoPlex.PeerApplication/appsettings.json`.
-3. Open `src/ServicePeer/AutoPlex/AutoPlex.Repository/Database/CreateDB.sql` in pgAdmin's Query Tool and execute it against `AutoPlex`.
-4. If you have a separate DML or seed-data SQL file, open it in the Query Tool and execute it after `CreateDB.sql`.
+3. Open the [DDL script](https://github.com/blessedneelesh/AutoPlexMotors.github.io/blob/main/docs/AutoPlex_motors_DDL.sql) in pgAdmin's Query Tool and execute it against `AutoPlex` to create the database tables.
+4. Open the [DML script](https://github.com/blessedneelesh/AutoPlexMotors.github.io/blob/main/docs/AutoPlex_motors_DML.sql) in the Query Tool and execute it after the DDL script to insert the seed data.
 
 The default connection string is:
 
